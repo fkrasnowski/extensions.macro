@@ -1,3 +1,5 @@
+
+
 # extensions.macro 🌌
 
 Extension functions and parameters for JavaScript inspired by Kotlin's extensions
@@ -20,7 +22,7 @@ Then just `import`:
 import extension from 'extensions.macro'
 ```
 
-> Note that you need to have _`babel`_ and _`babel-plugin-macros`_ installed
+> Note that you need to have _`@babel/core`_ and _`babel-plugin-macros`_ installed
 
 ## Motivation
 
